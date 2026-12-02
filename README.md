@@ -5,7 +5,7 @@
 <img src="assets/hero.svg" width="100%" alt="Uzan Khan — Cloud Data Engineer, AI Engineer, Cyber Security Specialist"/>
 
 <a href="https://github.com/uzankhan">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&width=720&lines=Building+data+pipelines+that+scale;Breaking+things+ethically+to+make+them+safer;Automating+everything+with+CI%2FCD;Ship+fast.+Build+secure.+Scale+smart." alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&width=720&lines=Building+data+pipelines+that+scale;Engineering+local-first+AI+tools;Building+secure+software" alt="Typing introduction"/>
 </a>
 
 <br/>
@@ -25,7 +25,7 @@
 |:--|:--|:--|:--|
 | [About me](#-about-me) | [Skills](#-skills--tech-arsenal) | [Featured projects](#-featured-projects) | [Contact](#-lets-connect) |
 | [Terminal](#-whoami) | [Cloud & AWS](#️-cloud--aws-services) | [Pipeline diagram](#-how-i-build-data-pipelines) | [Back to top](#) |
-| [What I do](#-what-i-do) | [Security toolkit](#️-cyber-security-toolkit) | [GitHub stats](#-github-stats) | |
+| [What I do](#-what-i-do) | [Security toolkit](#️-cyber-security-toolkit) | [Certifications](#-certifications--achievements) | |
 
 ---
 
@@ -39,7 +39,7 @@
 
 ## 👋 About Me
 
-I'm a **multi-disciplinary technologist** working across **cloud data engineering**, **AI engineering** and **cyber security**. I combine solid engineering with a security-first mindset, so the systems I build are reliable, scalable and resilient.
+I'm a **multi-disciplinary technologist** working across **cloud data engineering**, **AI engineering** and **cyber security**. I combine solid engineering with a security-first mindset to build practical data platforms, AI tools and software.
 
 Currently I'm going deep into **DevOps engineering**, with a focus on **CI/CD** pipelines. I also use AI to speed up how I build web apps, tools and automation.
 
@@ -134,7 +134,6 @@ Currently I'm going deep into **DevOps engineering**, with a focus on **CI/CD** 
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 
-
 <div align="center">
   <img src="https://skillicons.dev/icons?i=py,java,js,html,css,bash,aws,azure,docker,kafka,airflow,supabase,linux,git,github,githubactions,kali,vscode&perline=9" alt="Skill icons"/>
 </div>
@@ -166,7 +165,6 @@ Currently I'm going deep into **DevOps engineering**, with a focus on **CI/CD** 
 | 🧪 **Digital Forensics** | Investigating and analysing digital evidence |
 | 📚 **Foundations** | Cyber Security Fundamentals (certified) |
 
-
 ---
 
 ## 🔄 How I Build Data Pipelines
@@ -194,11 +192,11 @@ flowchart LR
 
 | Project | What it is | Link |
 |:--|:--|:--|
-| 🐰 **Bunny Ecosystem** | Open-source ecosystem: the **Axiom** language (`bite` CLI), the **Power Bash** onion-routing browser, and the long-term **Bunny-OS** microkernel goal | <!-- TODO: add repo link --> |
-| ⚔️ **Swordflow** | Vite + pnpm project deployed with GitHub Pages | [uzankhan/Swordflow](https://github.com/uzankhan/Swordflow) |
-| 🌐 **Subnetting Practice Lab** | Single-file HTML app: CIDR calculator, learn mode, practice lab, quiz and stats | <!-- TODO: add repo link --> |
-| 🛡️ **Cyber Knights** | Cybersecurity education portal with a 3D animated Three.js background | <!-- TODO: add repo link --> |
-| 🧠 **ProjectPilot / NeuraDock** | AI agent for project summaries and diagrams, plus a local Docker/Ollama CLI engine | <!-- TODO: add repo link --> |
+| 🏗️ **Tricon** | My website for container trading and portacabin trading. | [Visit tricon-portacabin.com](https://tricon-portacabin.com) |
+| ⚔️ **Swordflow** | Vite + pnpm project deployed with GitHub Pages. | [uzankhan/Swordflow](https://github.com/uzankhan/Swordflow) |
+| 🧠 **Axiom** | My experimental AI-native programming language, written in Rust. It uses intent blocks, declared capabilities, built-in AI constructs and a hash-chained execution ledger. Axiom is alpha software; review its security limitations before running code. | [Download Axiom](https://github.com/uzankhan/Axiom/releases) |
+| 🛡️ **Cyber Knights** | Cybersecurity education portal with a 3D animated Three.js background. | [Visit cyber-knights.pages.dev](https://cyber-knights.pages.dev) |
+| 🤖 **NumNumDock** | Local-first tool for running open-source LLMs in Docker, with hardware-aware model recommendations, isolated networking and a protected local API proxy. | [Install with `pip install numnumdock`](https://pypi.org/project/numnumdock/) · [GitHub repo](https://github.com/uzankhan/NumNumDock) |
 
 > 📂 **45+ public repositories** — websites, security tools and automation scripts. [Browse all →](https://github.com/uzankhan?tab=repositories)
 
@@ -206,14 +204,48 @@ flowchart LR
 
 ## 🏆 Certifications & Achievements
 
-| 🏅 | Achievement |
-|:--|:--|
-| ❄️ | Snowflake certifications (multiple badges) |
-| 🛡️ | Cyber Security Fundamentals certification |
-| 📈 | Digital Marketing certification |
-| 🏁 | Participant in 2 cyber security competitions / workshops |
-| 📦 | 20+ public repositories on GitHub |
-| ☁️ | Multi-cloud experience: AWS and Azure |
+### 🛡️ Cyber Security
+- Red Teamers — **LLM Security Professional** certificate
+- **Cisco Ethical Hacking** certificate
+- **Bano Qabil** — Ethical Hacking and Cyber Security Fundamentals certificates
+- **CCP** — 2 cyber security certificates
+- **Harvard University** — Cyber Security course digital badge
+
+### ☁️ Data, Cloud & Machine Learning
+- **Snowflake SnowPro Core** certificate, plus multiple Snowflake badges
+- **SMIT** — Cloud Data Engineering certificate
+- **Microsoft** — Fabric DP-700 certificate
+- **Google** — MLOps certificate
+
+### 🤖 Anthropic Courses & Certificates
+- **Claude 101** — Complete
+- **Claude Code 101**
+- **Claude Platform 101**
+- **Introduction to Claude Cowork**
+- **Claude Code in Action** — Complete
+- **AI Fluency: Framework & Foundations**
+- **Building with the Claude API**
+- **Introduction to Model Context Protocol**
+- **AI Fluency for educators**
+- **AI Fluency for students** — Complete
+- **Model Context Protocol: Advanced Topics**
+- **Claude with Amazon Bedrock**
+- **Claude on Google Cloud**
+- **Teaching AI Fluency**
+- **AI Fluency for nonprofits**
+- **Introduction to agent skills**
+- **Introduction to subagents**
+- **AI Capabilities and Limitations**
+- **AI Fluency for Small Businesses**
+- **AI Fluency for Builders**
+- **AI Fluency for pK-12 Educators**
+- **AI Fluency for Creative Work** — Complete (2 courses)
+- **Deploying Claude Enterprise with Confidence: The five decisions that shape your rollout**
+
+### 🌟 Other Achievements
+- Participant in 2 cyber security competitions / workshops
+- 20+ public repositories on GitHub
+- Multi-cloud experience: AWS and Azure
 
 ---
 
