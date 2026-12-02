@@ -215,19 +215,19 @@ flowchart LR
 - **Snowflake SnowPro Core** certificate, plus multiple Snowflake badges
 - **SMIT** — Cloud Data Engineering certificate
 - **Microsoft** — Fabric DP-700 certificate
-- **Google** — MLOps certificate
+- **Google** — MLOps Digital Badge
 
 ### 🤖 Anthropic Courses & Certificates
-- **Claude 101** — Complete
+- **Claude 101** 
 - **Claude Code 101**
 - **Claude Platform 101**
 - **Introduction to Claude Cowork**
-- **Claude Code in Action** — Complete
+- **Claude Code in Action** 
 - **AI Fluency: Framework & Foundations**
 - **Building with the Claude API**
 - **Introduction to Model Context Protocol**
 - **AI Fluency for educators**
-- **AI Fluency for students** — Complete
+- **AI Fluency for students** 
 - **Model Context Protocol: Advanced Topics**
 - **Claude with Amazon Bedrock**
 - **Claude on Google Cloud**
@@ -239,13 +239,9 @@ flowchart LR
 - **AI Fluency for Small Businesses**
 - **AI Fluency for Builders**
 - **AI Fluency for pK-12 Educators**
-- **AI Fluency for Creative Work** — Complete (2 courses)
+- **AI Fluency for Creative Work** 
 - **Deploying Claude Enterprise with Confidence: The five decisions that shape your rollout**
 
-### 🌟 Other Achievements
-- Participant in 2 cyber security competitions / workshops
-- 20+ public repositories on GitHub
-- Multi-cloud experience: AWS and Azure
 
 ---
 
