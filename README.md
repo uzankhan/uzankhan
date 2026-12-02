@@ -93,7 +93,6 @@ Currently I'm going deep into **DevOps engineering**, with a focus on **CI/CD** 
 ### 💬 Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -167,8 +166,6 @@ Currently I'm going deep into **DevOps engineering**, with a focus on **CI/CD** 
 | 🧪 **Digital Forensics** | Investigating and analysing digital evidence |
 | 📚 **Foundations** | Cyber Security Fundamentals (certified) |
 
-> [!NOTE]
-> All security work is done ethically: labs, CTFs, authorised assessments and education only.
 
 ---
 
@@ -203,7 +200,7 @@ flowchart LR
 | 🛡️ **Cyber Knights** | Cybersecurity education portal with a 3D animated Three.js background | <!-- TODO: add repo link --> |
 | 🧠 **ProjectPilot / NeuraDock** | AI agent for project summaries and diagrams, plus a local Docker/Ollama CLI engine | <!-- TODO: add repo link --> |
 
-> 📂 **20+ public repositories** — websites, security tools and automation scripts. [Browse all →](https://github.com/uzankhan?tab=repositories)
+> 📂 **45+ public repositories** — websites, security tools and automation scripts. [Browse all →](https://github.com/uzankhan?tab=repositories)
 
 ---
 
